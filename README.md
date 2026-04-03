@@ -1,161 +1,154 @@
-📊 Gen Z vs Millennials: Fintech Behavior & Mental Health Analyzer
+# Gen Z vs Millennials – Fintech Behavior & Mental Health Analyzer
 
+This project analyzes how **Gen Z** and **Millennials** use fintech products and how that usage relates to their **financial pressure** and **mental health stress levels**.
 
-🔍 Project Overview
+> Base dataset and initial project idea inspired by `aapurwah/GenZ-vs-Millennials-Fintech-Mental-Health-Analyzer`.  
+> Extended analysis, documentation, and case-study framing by **Sourabh Narvariya**.
 
-Fintech platforms have reshaped how younger generations spend, borrow, and invest. While these tools increase convenience and access to credit, they may also contribute to rising financial pressure, mental stress, and poor work-life balance, particularly among Gen Z.
+---
 
-This project is an end-to-end behavioral analytics case study that analyzes how fintech usage patterns (spending, debt, BNPL, subscriptions, investments) are associated with mental health stress and work-life balance, comparing Gen Z and Millennials using data-driven evidence.
+## 🎯 Project Overview
 
-The goal is to derive actionable insights for fintech product teams, employers, and policymakers.
+The goal of this project is to understand the relationship between:
 
-🎯 Problem Statement
+- Fintech usage (credit cards, BNPL, subscriptions, investments)  
+- Financial pressure and money-related behavior  
+- Mental health stress and work-life balance  
 
-Fintech companies and employers often lack visibility into how digital financial behaviors affect users’ well-being.
+The project is structured like a **business case study** that a fintech or analytics team could use to identify at-risk customer segments and design better financial wellness interventions.
 
-This project answers:
+---
 
-How are fintech usage patterns associated with financial pressure, mental stress, and work-life balance across Gen Z and Millennials?
+## 📂 Dataset & Key Features
 
-🧾 Dataset Description
+Generations covered:
 
-Size: 6,000 users
+- **Gen Z**
+- **Millennials**
 
-Generations: Gen Z, Millennials
+Key columns used: [page:10]
 
-Key columns used:
+- **Financial**
+  - `annual_income`
+  - `monthly_spending`
+  - `savings_percentage`
+  - `debt_amount`
+- **Fintech usage**
+  - `uses_credit_card`
+  - `buy_now_pay_later_user`
+  - `subscription_services_count`
+  - `investment_type`
+- **Behavioral**
+  - `impulse_buying_score`
+  - `social_media_usage_hours_per_day`
+- **Well-being**
+  - `mental_health_stress_level`
+  - `work_life_balance_score`
+- **Segmentation**
+  - `generation` (Gen Z / Millennial)
 
-Financial: annual_income, monthly_spending, savings_percentage, debt_amount
+---
 
-Fintech usage: uses_credit_card, buy_now_pay_later_user, subscription_services_count, investment_type
+## 🧠 Methodology & Analytics Approach
 
-Behavioral: impulse_buying_score, social_media_usage_hours_per_day
+1. **Data Curation & Validation**  
+   - Focused on fintech and well-being variables.  
+   - Ensured values are financially realistic and consistent.
 
-Well-being: mental_health_stress_level, work_life_balance_score
+2. **Feature Engineering**  
+   - **Financial Pressure Score**  
+     - Combines high spending, low savings, and higher debt load into a single indicator.  
+   - **Lifestyle Stress Indicator**  
+     - Combines impulse buying, digital exposure, and stress level.
 
-Segmentation: generation
+3. **Exploratory Data Analysis (EDA)**  
+   - Group comparisons: Gen Z vs Millennials.  
+   - Correlation analysis between fintech usage, financial pressure, and mental stress.  
+   - Hypothesis-driven EDA (e.g., “BNPL users have higher financial pressure”).
 
-🛠️ Tools & Technologies
+4. **Dashboard Design**  
+   - Executive-style **Power BI** dashboard to summarize key patterns and segment-level risks.
 
-Python: pandas, numpy
+---
 
-Analytics: Feature engineering, correlation analysis, hypothesis-driven EDA
+## ❓ Key Questions Answered
 
-Visualization: Power BI
+- Do **Gen Z** users experience higher financial pressure than **Millennials**?  
+- Is **BNPL** and **credit card** usage associated with increased financial stress?  
+- How does **financial pressure** relate to **mental health stress levels**?  
+- Do lifestyle behaviors (impulse buying, social media usage) amplify stress?  
+- Does financial pressure impact **work-life balance**?
 
-Documentation: GitHub, Markdown
+---
 
-❓ Key Questions Answered
+## 📈 Dashboard Overview (Power BI)
 
-Do Gen Z users experience higher financial pressure than Millennials?
+The Power BI dashboard is designed to help stakeholders quickly understand:
 
-Is BNPL and credit card usage associated with increased financial stress?
+- Gen Z vs Millennials **financial pressure comparison**  
+- Impact of **BNPL & credit card usage** on financial stress  
+- Relationship between **financial pressure** and **mental health stress**  
+- How **lifestyle behavior** (impulse buying, social media) amplifies stress  
+- Link between **financial pressure** and **work-life balance**
 
-How does financial pressure relate to mental health stress levels?
+**Primary KPIs:**
 
-Do lifestyle behaviors (impulse buying, social media usage) amplify stress?
+- Financial Pressure Score  
+- Lifestyle Stress Indicator  
+- BNPL usage rate  
+- Average work-life balance score  
 
-Does financial pressure impact work-life balance?
+---
 
-🧠 Methodology
+## 🔑 Sample Insights (Data-Backed)
 
-Data Curation & Validation
-Focused on fintech and well-being variables; ensured financial realism.
+Some of the types of insights this analysis surfaces: [page:10]
 
-Feature Engineering
+- Gen Z users show a higher average **financial pressure** than Millennials.  
+- BNPL users exhibit higher financial pressure compared to non-users.  
+- Credit card users also show an elevated financial pressure score.  
 
-Financial Pressure Score: spending burden + low savings + debt load
+(Exact numbers and visuals are presented in the notebook / Power BI dashboard.)
 
-Lifestyle Stress Indicator: impulse behavior + digital exposure + stress level
+---
 
-Exploratory Data Analysis (EDA)
-Hypothesis-driven analysis using group comparisons and correlations.
+## 🛠 Tools & Technologies
 
-Dashboard Design
-Executive-style Power BI dashboard highlighting key risk patterns and insights.
+- **Python**: `pandas`, `numpy` for data wrangling and feature engineering  
+- **Analytics**: Correlation analysis, group comparison, hypothesis-driven EDA  
+- **Visualization**: Power BI dashboard (and can be extended with matplotlib/seaborn)  
+- **Documentation**: GitHub, Markdown for case-study style reporting  
 
-📈 Dashboard Overview
+---
 
-The Power BI dashboard includes:
+## 🚀 How to Use This Project
 
-Gen Z vs Millennials financial pressure comparison
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Sourabh-Narvariya/fintech-mental-health-analyzer.git
+   cd fintech-mental-health-analyzer
+   ```
 
-BNPL & credit card impact on financial stress
+2. **Explore the dataset**
+   - Open the CSV file in your preferred tool (Python, Excel, etc.).
 
-Financial pressure vs mental health stress
+3. **Run the analysis**
+   - Use the Python script / notebook (to be added under `notebooks/`) to reproduce the feature engineering and EDA.
 
-Lifestyle behavior and stress amplification
+4. **View the dashboard**
+   - Open the Power BI report (if shared) or recreate visuals using the provided logic.
 
-Financial pressure vs work-life balance
+---
 
-Primary KPIs:
+## 💼 Resume-Friendly Description
 
-Financial Pressure Score
+> **Gen Z vs Millennials – Fintech & Mental Health Analytics**  
+> • Analyzed fintech usage and mental-health stress patterns across Gen Z and Millennial users using Python and Power BI.  
+> • Engineered composite scores for financial pressure and lifestyle stress to quantify risk segments.  
+> • Identified behavior and product usage patterns (BNPL, credit cards) associated with higher financial stress and poorer work-life balance.
 
-Lifestyle Stress Indicator
+---
 
-BNPL usage rate
+## 📎 Author
 
-Average work-life balance score
-
-🔑 Key Insights (Data-Backed)
-
-Gen Z shows ~8% higher average financial pressure than Millennials.
-
-BNPL users exhibit ~6% higher financial pressure than non-users.
-
-Credit card users show ~5% higher financial pressure.
-
-Financial pressure increases consistently from low → high mental stress.
-
-Lifestyle behaviors (impulse buying, social media usage) show very strong correlation with stress indicators.
-
-Financial pressure has a moderate negative correlation (~-0.25) with work-life balance.
-
-💡 Business Implications
-For Fintech Companies
-
-Identify high-risk users early using behavioral signals.
-
-Introduce responsible BNPL limits and spending nudges.
-
-Design stress-aware credit and subscription products.
-
-For Employers
-
-Financial stress is linked to poorer work-life balance.
-
-Opportunity to introduce financial wellness and education programs.
-
-For Policymakers
-
-Supports the need for responsible BNPL and credit regulation.
-
-Highlights the importance of early financial literacy initiatives.
-
-🌟 How This Project Stands Out
-
-Focuses on behavioral impact, not just transactions
-
-Uses explainable composite metrics, not black-box ML
-
-Treats mental health ethically and responsibly
-
-Framed as a real fintech product & policy problem
-
-Built end-to-end with clear storytelling
-
-🚀 Future Improvements
-
-ML-based user risk segmentation
-
-Time-series analysis with longitudinal data
-
-Integration of behavioral nudges simulation
-
-Cross-country or city-level analysis
-
-👤 Author
-
-Apoorva Aware
-Aspiring Data Analyst | Fintech & Behavioral Analytics
+Project documented by **Sourabh Narvariya**
